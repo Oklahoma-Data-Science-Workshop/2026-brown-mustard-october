@@ -2,7 +2,7 @@
 
 ## Speakers: Chris Brown, PhD and TJ Mustard, PhD
 
-## October 16th
+## October 16th, 2026
 
 ## Abstract 
 
