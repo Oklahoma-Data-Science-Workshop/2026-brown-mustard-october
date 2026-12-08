@@ -1,1 +1,1 @@
-# 2026-brown-mustard-octoboer.
+# 2026-brown-mustard-october.
